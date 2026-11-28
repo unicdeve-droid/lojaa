@@ -72,7 +72,7 @@ export default function Footer({ siteNome }: { siteNome?: string }) {
           <div className="footer-atendimento">
             <div className="flex items-center gap-2">
               <svg width="20" height="20" fill="none" viewBox="0 0 20 20">
-                <path clipRule="evenodd" d="M13.6 14.2c.4.3.4.9,0,1.2l-1,.8c-.4.3-1.2.5-1.7.3 0,0-2.1-.4-4.6-2.9C3.8 11.1 3.4 9.1 3.4 9.1 3.2 8.5 3.4 7.8 3.7 7.4l.8-1c.3-.4.9-.4 1.2 0L6.9 7.9c.2.3.2.7 0 1L6.3 9.7s0 1.4 1.1 2.5c1.1 1.1 2.5 1.1 2.5 1.1l.8-.5c.3-.2.8-.2 1 0L13.6 14.2Z" fillRule="evenodd" stroke="#0A5AD6" strokeLinecap="round" strokeWidth="1.5"/>
+                <path clipRule="evenodd" d="M13.6 14.2c.4.3.4.9,0,1.2l-1,.8c-.4.3-1.2.5-1.7.3 0,0-2.1-.4-4.6-2.9C3.8 11.1 3.4 9.1 3.4 9.1 3.2 8.5 3.4 7.8 3.7 7.4l.8-1c.3-.4.9-.4 1.2 0L6.9 7.9c.2.3.2.7 0 1L6.3 9.7s0 1.4 1.1 2.5c1.1 1.1 2.5 1.1 2.5 1.1l.8-.5c.3-.2.8-.2 1 0L13.6 14.2Z" fillRule="evenodd" stroke="#006039" strokeLinecap="round" strokeWidth="1.5"/>
               </svg>
               <span className="text-sm font-semibold text-gazin-dark">Atendimento</span>
             </div>
@@ -125,8 +125,8 @@ export default function Footer({ siteNome }: { siteNome?: string }) {
             <div className="footer-nav-col">
               <h3>Redes Sociais</h3>
               <ul>
-                <li><a onClick={e => e.preventDefault()} className="flex items-center gap-2" style={{ pointerEvents: 'none', cursor: 'default' }}><svg width="16" height="16" fill="#0A5AD6" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a></li>
-                <li><a onClick={e => e.preventDefault()} className="flex items-center gap-2" style={{ pointerEvents: 'none', cursor: 'default' }}><svg width="16" height="16" fill="none" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#0A5AD6" strokeWidth="1.8"/><circle cx="12" cy="12" r="4" stroke="#0A5AD6" strokeWidth="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="#0A5AD6"/></svg>Instagram</a></li>
+                <li><a onClick={e => e.preventDefault()} className="flex items-center gap-2" style={{ pointerEvents: 'none', cursor: 'default' }}><svg width="16" height="16" fill="#006039" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a></li>
+                <li><a onClick={e => e.preventDefault()} className="flex items-center gap-2" style={{ pointerEvents: 'none', cursor: 'default' }}><svg width="16" height="16" fill="none" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#006039" strokeWidth="1.8"/><circle cx="12" cy="12" r="4" stroke="#006039" strokeWidth="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="#006039"/></svg>Instagram</a></li>
               </ul>
             </div>
           </nav>

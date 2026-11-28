@@ -2,27 +2,6 @@
 // página de produto, logo abaixo do topo. Para editar os textos, altere ITENS.
 const ITENS = [
   {
-    titulo: 'Frete para todo o Brasil',
-    sub: 'Receba em casa',
-    icon: (
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-        <path d="M1 3h13v10H1zM14 6h4l3 3v4h-7z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/>
-        <circle cx="6" cy="16" r="2" stroke="currentColor" strokeWidth="1.7"/>
-        <circle cx="17" cy="16" r="2" stroke="currentColor" strokeWidth="1.7"/>
-      </svg>
-    ),
-  },
-  {
-    titulo: 'Até 12x sem juros',
-    sub: 'No cartão',
-    icon: (
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-        <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" strokeWidth="1.7"/>
-        <path d="M2 9h20" stroke="currentColor" strokeWidth="1.7"/>
-      </svg>
-    ),
-  },
-  {
     titulo: 'PIX com desconto',
     sub: 'Aprovação na hora',
     icon: (
