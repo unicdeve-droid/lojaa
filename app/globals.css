@@ -3853,8 +3853,8 @@ body {
 .natal-luzes::before{ content:none !important; }   /* remove o fio chapado antigo */
 .natal-luzes svg{ width:100%; height:100%; display:block; }
 .natal-luzes i{ display:none !important; }
-/* guirlanda 3D premium em todas as larguras (esconde a versão antiga de laços) */
-.natal-mobile-wrap, .natal-mobile{ display:none !important; }
+/* no celular mostra os DOIS enfeites juntos (guirlanda 3D + laços); no desktop só a 3D */
+@media (min-width:521px){ .natal-mobile-wrap, .natal-mobile{ display:none !important; } }
 /* respiro no topo pra guirlanda não encostar no logo */
 @media (min-width:769px){ .gazin-header{ padding-top:1rem !important; } }
 @media (max-width:768px){ .gazin-header{ padding-top:2rem !important; } }
