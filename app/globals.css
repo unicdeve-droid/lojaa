@@ -419,7 +419,7 @@ body {
   width: 100%;
   overflow: hidden;
   position: relative;
-  background: #e8e8e8;
+  background: #A4161A;
 }
 
 .banner-carousel .swiper-slide img {
@@ -431,7 +431,7 @@ body {
 .banner-carousel-placeholder {
   width: 100%;
   aspect-ratio: 1920/530;
-  background: #006039;
+  background: linear-gradient(180deg, #B3121B 0%, #8A0E16 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -445,7 +445,7 @@ body {
   position: relative;
   width: 100%;
   overflow: hidden;
-  background: #e8e8e8;
+  background: #A4161A;
   height: clamp(160px, 28vw, 530px);
   /* Sombra inferior que dá sensação de "plataforma" elevada */
   box-shadow:
@@ -3842,4 +3842,22 @@ body {
 .busca-mobile .search-bar{ background:#fff !important; border:1px solid #e6e7eb !important; }
 .busca-mobile .search-bar input{ color:#1b1b1f !important; }
 
-/* decoração de Natal ligada (as luzes vêm do tema sazonal acima) */
+/* ── Guirlanda de Natal premium (desktop) ── */
+.natal-luzes{
+  position:absolute; top:0; left:0; right:0; height:34px;
+  padding:0; margin:0; display:block; overflow:visible; pointer-events:none; z-index:4;
+}
+.natal-luzes::before{ content:none !important; }   /* remove o fio chapado antigo */
+.natal-luzes svg{ width:100%; height:100%; display:block; }
+.natal-luzes i{ display:none !important; }
+/* reserva um respiro no topo do header pra guirlanda não encostar no logo */
+@media (min-width:769px){ .gazin-header{ padding-top:1rem !important; } }
+/* cintilar suave do brilho das bolas */
+@keyframes nd-twinkle{ 0%,100%{ opacity:.12 } 50%{ opacity:.42 } }
+.natal-luzes .nd-glow{ opacity:.2; animation:nd-twinkle 3.4s ease-in-out infinite; }
+.natal-luzes .nd-d0{ animation-delay:0s }
+.natal-luzes .nd-d1{ animation-delay:.6s }
+.natal-luzes .nd-d2{ animation-delay:1.2s }
+.natal-luzes .nd-d3{ animation-delay:1.8s }
+.natal-luzes .nd-d4{ animation-delay:2.4s }
+@media (prefers-reduced-motion:reduce){ .natal-luzes .nd-glow{ animation:none } }
