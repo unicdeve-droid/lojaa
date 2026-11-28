@@ -121,16 +121,13 @@ export default function Header({ logoUrl, siteNome }: { logoUrl?: string; siteNo
                     </svg>
                   </button>
                 )}
-                <Link href="/carrinho"
-                  className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-md flex-shrink-0"
-                  style={{ background: 'rgba(255,255,255,0.55)', border: '1px solid rgba(255,255,255,0.85)' }}
-                >
-                  <svg width="20" height="20" fill="none" viewBox="0 0 24 22">
+                <Link href="/carrinho" className="relative flex items-center flex-shrink-0 text-white p-1">
+                  <svg width="22" height="22" fill="none" viewBox="0 0 24 22">
                     <path d="M1 1h3l1.68 8.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L21 4H6" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8"/>
                     <circle cx="9" cy="19" r="1.5" fill="white"/>
                     <circle cx="18" cy="19" r="1.5" fill="white"/>
                   </svg>
-                  <span className="text-white text-sm font-bold">{totalItens}</span>
+                  {totalItens > 0 && <span className="cart-count">{totalItens}</span>}
                 </Link>
               </div>
             </div>
@@ -212,15 +209,11 @@ export default function Header({ logoUrl, siteNome }: { logoUrl?: string; siteNo
 
               {/* Carrinho desktop */}
               <Link href="/carrinho" className="header-cart relative">
-                <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+                <svg width="26" height="26" fill="none" viewBox="0 0 24 24">
                   <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" stroke="white" strokeLinecap="round" strokeWidth="1.8"/>
                   <path d="M3 6h18" stroke="white" strokeLinecap="round" strokeWidth="1.8"/>
                   <path d="M16 10a4 4 0 0 1-8 0" stroke="white" strokeLinecap="round" strokeWidth="1.8"/>
                 </svg>
-                <div className="hidden xl:block text-left">
-                  <p className="text-white text-xs opacity-80">Meu</p>
-                  <p className="text-white text-xs font-semibold">Carrinho</p>
-                </div>
                 {totalItens > 0 && <span className="cart-count">{totalItens}</span>}
               </Link>
             </div>

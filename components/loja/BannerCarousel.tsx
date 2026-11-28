@@ -86,8 +86,12 @@ export default function BannerCarousel({ banners }: Props) {
   if (!banners.length) {
     return (
       <div
-        className="w-full bg-gradient-to-r from-blue-600 to-blue-800 flex items-center justify-center"
-        style={{ height: 'clamp(180px, 28vw, 530px)' }}
+        className="w-full flex items-center justify-center"
+        style={{
+          height: 'clamp(180px, 28vw, 530px)',
+          background:
+            'radial-gradient(1200px 320px at 80% -40%, rgba(255,255,255,0.10), transparent 60%), linear-gradient(135deg, #a8141c 0%, #7c0f15 55%, #5e0a10 100%)',
+        }}
       >
         <div className="text-center text-white opacity-50">
           <p className="text-lg font-semibold">Configure banners no painel admin</p>

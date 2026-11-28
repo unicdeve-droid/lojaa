@@ -3818,6 +3818,9 @@ body {
   background:rgba(255,255,255,.14) !important; border:1px solid rgba(255,255,255,.25) !important; border-radius:9px;
 }
 .gazin-header .header-user-area:hover, .gazin-header .header-cart:hover{ background:rgba(255,255,255,.24) !important; box-shadow:none !important; }
+/* carrinho: só o ícone (sem caixa/fundo) */
+.gazin-header .header-cart{ background:transparent !important; border:none !important; padding:4px !important; }
+.gazin-header .header-cart:hover{ background:rgba(255,255,255,.12) !important; }
 .gazin-header .cart-count{ background:#FF9D2E !important; color:#fff !important; box-shadow:none !important; }
 
 /* barra de categorias */
@@ -3842,16 +3845,19 @@ body {
 .busca-mobile .search-bar{ background:#fff !important; border:1px solid #e6e7eb !important; }
 .busca-mobile .search-bar input{ color:#1b1b1f !important; }
 
-/* ── Guirlanda de Natal premium (desktop) ── */
+/* ── Guirlanda de Natal premium (desktop e celular) ── */
 .natal-luzes{
-  position:absolute; top:0; left:0; right:0; height:34px;
-  padding:0; margin:0; display:block; overflow:visible; pointer-events:none; z-index:4;
+  position:absolute; top:0; left:0; right:0; height:32px;
+  padding:0; margin:0; display:block !important; overflow:visible; pointer-events:none; z-index:4;
 }
 .natal-luzes::before{ content:none !important; }   /* remove o fio chapado antigo */
 .natal-luzes svg{ width:100%; height:100%; display:block; }
 .natal-luzes i{ display:none !important; }
+/* usa a guirlanda premium também no celular (esconde a versão antiga de laços) */
+.natal-mobile-wrap, .natal-mobile{ display:none !important; }
 /* reserva um respiro no topo do header pra guirlanda não encostar no logo */
 @media (min-width:769px){ .gazin-header{ padding-top:1rem !important; } }
+@media (max-width:768px){ .gazin-header{ padding-top:2.1rem !important; } }
 /* cintilar suave do brilho das bolas */
 @keyframes nd-twinkle{ 0%,100%{ opacity:.12 } 50%{ opacity:.42 } }
 .natal-luzes .nd-glow{ opacity:.2; animation:nd-twinkle 3.4s ease-in-out infinite; }
