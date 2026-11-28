@@ -158,7 +158,7 @@ export default function NatalLuzes() {
       {/* Celular */}
       <div className="natal-mobile-wrap" aria-hidden="true">
         <svg className="natal-mobile" viewBox="0 0 400 120" preserveAspectRatio="xMidYMin meet">
-          <g fill="none" stroke="#c9a23a" strokeWidth="1.3" strokeLinecap="round" opacity="0.95">
+          <g fill="none" stroke="#3f7a43" strokeWidth="1.3" strokeLinecap="round" opacity="0.9">
             {ARCOS.map(([a, b, c], i) => (
               <path key={`a${i}`} d={`M${a[0]} ${a[1]} Q${b[0]} ${b[1]} ${c[0]} ${c[1]}`} />
             ))}

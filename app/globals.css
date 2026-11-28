@@ -3848,16 +3848,16 @@ body {
 /* ── Guirlanda de Natal premium (desktop e celular) ── */
 .natal-luzes{
   position:absolute; top:0; left:0; right:0; height:32px;
-  padding:0; margin:0; display:block !important; overflow:visible; pointer-events:none; z-index:4;
+  padding:0; margin:0; display:block; overflow:visible; pointer-events:none; z-index:4;
 }
 .natal-luzes::before{ content:none !important; }   /* remove o fio chapado antigo */
 .natal-luzes svg{ width:100%; height:100%; display:block; }
 .natal-luzes i{ display:none !important; }
-/* usa a guirlanda premium também no celular (esconde a versão antiga de laços) */
-.natal-mobile-wrap, .natal-mobile{ display:none !important; }
-/* reserva um respiro no topo do header pra guirlanda não encostar no logo */
+/* no celular (≤520px) volta a decoração antiga de laços; a guirlanda 3D fica no desktop/tablet */
+@media (max-width:520px){ .natal-luzes{ display:none !important; } }
+/* respiro no topo pra guirlanda 3D não encostar no logo (desktop/tablet) */
 @media (min-width:769px){ .gazin-header{ padding-top:1rem !important; } }
-@media (max-width:768px){ .gazin-header{ padding-top:2.1rem !important; } }
+@media (min-width:521px) and (max-width:768px){ .gazin-header{ padding-top:1.5rem !important; } }
 /* cintilar suave do brilho das bolas */
 @keyframes nd-twinkle{ 0%,100%{ opacity:.12 } 50%{ opacity:.42 } }
 .natal-luzes .nd-glow{ opacity:.2; animation:nd-twinkle 3.4s ease-in-out infinite; }
