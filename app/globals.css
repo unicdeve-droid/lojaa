@@ -3838,8 +3838,8 @@ body {
 .sidebar-menu-header span, .sidebar-menu-header button{ color:#fff !important; }
 
 /* faixa de aviso: escura e sóbria */
-.faixa-aviso{ background:#111827 !important; color:#fff !important; border-bottom:none !important; }
-.faixa-aviso-sep{ color:rgba(255,255,255,.45) !important; }
+.faixa-aviso{ background:#A4001E !important; color:#fff !important; border-bottom:none !important; }
+.faixa-aviso-sep{ color:rgba(255,255,255,.55) !important; }
 
 /* busca mobile fora do header */
 .busca-mobile .search-bar{ background:#fff !important; border:1px solid #e6e7eb !important; }
