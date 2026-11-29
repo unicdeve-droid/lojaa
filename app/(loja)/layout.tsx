@@ -2,21 +2,26 @@ import { prisma } from '@/lib/prisma'
 import Header from '@/components/loja/Header'
 import Footer from '@/components/loja/Footer'
 import MetaPixel from '@/components/loja/MetaPixel'
+import WhatsAppFlutuante from '@/components/loja/WhatsAppFlutuante'
 
 export const dynamic = 'force-dynamic'
 
 async function getSiteConfig() {
   try {
-    const [logoRow, nomeRow] = await Promise.all([
+    const [logoRow, nomeRow, waRow, waMsgRow] = await Promise.all([
       prisma.siteConfig.findUnique({ where: { key: 'logo_url' } }),
       prisma.siteConfig.findUnique({ where: { key: 'site_nome' } }),
+      prisma.siteConfig.findUnique({ where: { key: 'whatsapp_numero' } }),
+      prisma.siteConfig.findUnique({ where: { key: 'whatsapp_mensagem' } }),
     ])
     return {
       logoUrl:  logoRow?.value  || undefined,
       siteNome: nomeRow?.value  || 'Minha Loja',
+      whatsapp: waRow?.value    || undefined,
+      whatsappMsg: waMsgRow?.value || undefined,
     }
   } catch {
-    return { logoUrl: undefined, siteNome: 'Minha Loja' }
+    return { logoUrl: undefined, siteNome: 'Minha Loja', whatsapp: undefined, whatsappMsg: undefined }
   }
 }
 
@@ -32,7 +37,7 @@ export async function generateMetadata() {
 }
 
 export default async function LojaLayout({ children }: { children: React.ReactNode }) {
-  const { logoUrl, siteNome } = await getSiteConfig()
+  const { logoUrl, siteNome, whatsapp, whatsappMsg } = await getSiteConfig()
   return (
     <div className="flex flex-col min-h-screen">
       <MetaPixel />
@@ -41,6 +46,7 @@ export default async function LojaLayout({ children }: { children: React.ReactNo
         {children}
       </main>
       <Footer siteNome={siteNome} />
+      <WhatsAppFlutuante numero={whatsapp} mensagem={whatsappMsg} />
     </div>
   )
 }

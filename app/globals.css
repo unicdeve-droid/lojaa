@@ -3877,3 +3877,16 @@ body {
   .product-shelf{ padding:1rem 1rem 0 !important; }
   .busca-mobile{ padding:.75rem 1rem 0 !important; }
 }
+
+/* ── Botão flutuante do WhatsApp ── */
+.whatsapp-flutuante{
+  position:fixed; right:16px; bottom:16px; z-index:997;
+  width:56px; height:56px; border-radius:50%;
+  box-shadow:0 6px 18px rgba(0,0,0,.22);
+  transition:transform .15s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.whatsapp-flutuante img{ width:100%; height:100%; display:block; }
+.whatsapp-flutuante:hover{ transform:scale(1.06); }
+.whatsapp-flutuante:focus-visible{ outline:3px solid #25D366; outline-offset:3px; }
+@media (min-width:768px){ .whatsapp-flutuante{ right:24px; bottom:24px; width:60px; height:60px; } }
