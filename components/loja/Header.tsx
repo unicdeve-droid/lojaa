@@ -133,13 +133,7 @@ export default function Header({ logoUrl, siteNome }: { logoUrl?: string; siteNo
             </div>
             {!semBuscaMobile && (
             <form onSubmit={handleBusca} className="search-bar">
-              <input type="text" placeholder="O que você procura?" value={busca} onChange={e => setBusca(e.target.value)} />
-              <button type="submit" className="search-btn-orange">
-                <svg width="20" height="20" fill="none" viewBox="0 0 24 24">
-                  <circle cx="11" cy="11" r="8" stroke="white" strokeWidth="2"/>
-                  <path d="M21 21l-4.35-4.35" stroke="white" strokeLinecap="round" strokeWidth="2"/>
-                </svg>
-              </button>
+              <input type="search" enterKeyHint="search" placeholder="O que você procura?" value={busca} onChange={e => setBusca(e.target.value)} />
             </form>
             )}
           </div>
@@ -168,13 +162,7 @@ export default function Header({ logoUrl, siteNome }: { logoUrl?: string; siteNo
                 <StoreLogo logoUrl={logoUrl} siteNome={siteNome} />
               </Link>
               <form onSubmit={handleBusca} className="search-bar">
-                <input type="text" placeholder="Buscar produtos..." value={busca} onChange={e => setBusca(e.target.value)} />
-                <button type="submit" className="search-btn-orange">
-                  <svg width="20" height="20" fill="none" viewBox="0 0 24 24">
-                    <circle cx="11" cy="11" r="8" stroke="white" strokeWidth="2"/>
-                    <path d="M21 21l-4.35-4.35" stroke="white" strokeLinecap="round" strokeWidth="2"/>
-                  </svg>
-                </button>
+                <input type="search" enterKeyHint="search" placeholder="Buscar produtos..." value={busca} onChange={e => setBusca(e.target.value)} />
               </form>
 
               {/* Perfil desktop */}

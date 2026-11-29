@@ -131,8 +131,7 @@ export default async function HomePage() {
       <BannerCarousel banners={banners} />
       <BuscaMobile />
 
-      <ProductShelf titulo="Mais Populares" subtitulo="Confira o que todo mundo está comprando"
-        linkVerMais="/categoria/mais-populares" produtos={populares} scrollHorizontal />
+      <ProductShelf produtos={populares} scrollHorizontal />
 
       <ProductShelf titulo="Novidades" subtitulo="Os lançamentos mais recentes"
         linkVerMais="/categoria/novidades" produtos={novidades} scrollHorizontal />
@@ -148,21 +147,6 @@ export default async function HomePage() {
         </Fragment>
       ))}
       {vitrines.slice(vitrinesUsadas).map((_, k) => vitrineNo(vitrinesUsadas + k))}
-
-      {/* Categorias dinâmicas do banco */}
-      {categorias.length > 0 && (
-        <section className="max-w-7xl mx-auto px-4 py-6">
-          <h2 className="text-lg font-bold text-gray-800 mb-4">Explore por categoria</h2>
-          <div className="flex flex-wrap gap-2">
-            {categorias.map(cat => (
-              <Link key={cat.slug} href={`/categoria/${cat.slug}`}
-                className="px-4 py-2 bg-blue-600 text-white text-sm rounded-full hover:bg-blue-700 transition-colors">
-                {cat.nome}
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
 
       {promocoes.length > 0 && (
         <ProductShelf titulo="Promoções" subtitulo="Melhores ofertas do dia"

@@ -1,6 +1,5 @@
 'use client'
 import { useEffect, useId } from 'react'
-import Link from 'next/link'
 import ProductCard from './ProductCard'
 
 interface Produto {
@@ -18,7 +17,7 @@ interface Produto {
 }
 
 interface Props {
-  titulo: string
+  titulo?: string
   subtitulo?: string
   linkVerMais?: string
   produtos: Produto[]
@@ -51,22 +50,11 @@ export default function ProductShelf({ titulo, subtitulo, linkVerMais, produtos,
 
   return (
     <section className="product-shelf">
-      <div className="shelf-header">
-        <div>
+      {titulo && (
+        <div className="shelf-header">
           <h2 className="shelf-title">{titulo}</h2>
-          {subtitulo && (
-            <p className="shelf-subtitle">{subtitulo}</p>
-          )}
         </div>
-        {linkVerMais && (
-          <Link href={linkVerMais} className="shelf-link">
-            Confira mais
-            <svg width="6" height="10" fill="none" viewBox="0 0 6 10">
-              <path d="M1 9L5 5L1 1" stroke="currentColor" strokeLinecap="round" strokeWidth="1.5"/>
-            </svg>
-          </Link>
-        )}
-      </div>
+      )}
 
       {/* Desktop: Swiper */}
       <div className="relative hidden md:block">
@@ -109,13 +97,6 @@ export default function ProductShelf({ titulo, subtitulo, linkVerMais, produtos,
               <ProductCard key={p.id} {...p} />
             ))}
           </div>
-          {linkVerMais && produtos.length > 6 && (
-            <div className="md:hidden mt-3 text-center">
-              <Link href={linkVerMais} className="text-blue-600 text-sm font-medium">
-                Ver todos →
-              </Link>
-            </div>
-          )}
         </>
       )}
     </section>

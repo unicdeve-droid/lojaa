@@ -3867,3 +3867,13 @@ body {
 .natal-luzes .nd-d3{ animation-delay:1.8s }
 .natal-luzes .nd-d4{ animation-delay:2.4s }
 @media (prefers-reduced-motion:reduce){ .natal-luzes .nd-glow{ animation:none } }
+
+/* ── Minimalista (home): busca sem botão laranja, prateleiras sem textos extras ── */
+.search-bar button[type="submit"], .search-btn-orange{ display:none !important; }
+.search-bar input[type="search"]::-webkit-search-cancel-button{ -webkit-appearance:none; appearance:none; }
+.shelf-header{ margin-bottom:.75rem !important; }
+.shelf-title{ font-size:1.05rem !important; }
+@media (max-width:768px){
+  .product-shelf{ padding:1rem 1rem 0 !important; }
+  .busca-mobile{ padding:.75rem 1rem 0 !important; }
+}
